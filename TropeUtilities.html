@@ -90,6 +90,7 @@
   <script src="MergeLyrics.js" defer></script>
   <script src="AudioTimeSlice.js" defer></script>
   <script src="ViewLyrics.js" defer></script>
+  <script src="UploadTrope.js" defer></script>
 </head>
 <body>
   <main class="utilities-panel">
@@ -98,6 +99,7 @@
       <button id="mergeLyricsFilesBtn" class="utility-button" type="button">Merge Lyrics JSON Files</button>
       <button id="audioTimeSliceBtn" class="utility-button" type="button">Audio Time Slice</button>
       <button id="viewLyricsBtn" class="utility-button" type="button">View Lyrics JSON Files</button>
+      <button id="uploadTropeBtn" class="utility-button" type="button">Upload Trope JSON Files</button>
     </div>
 
     <section id="mergePanel" class="merge-panel" aria-labelledby="mergeHeading">
@@ -228,6 +230,18 @@
 <textarea id="ats-jsonOutput" readonly></textarea>
 
 
+    </section>
+
+    <section id="uploadTropePanel" class="merge-panel" aria-labelledby="uploadTropeHeading">
+      <h2 id="uploadTropeHeading">Upload Trope JSON Files</h2>
+      <p>Stage 1: hosted interface test. GitHub authentication and uploads are not enabled yet.</p>
+      <button id="uploadTropeConnect" type="button" disabled>Connect to GitHub</button>
+      <div class="field" style="margin-top:16px;">
+        <label for="uploadTropeFiles">Choose JSON files:</label>
+        <input id="uploadTropeFiles" type="file" accept=".json,application/json" multiple>
+      </div>
+      <button type="button" disabled>Upload Selected JSON Files</button>
+      <div id="uploadTropeStatus" role="status" aria-live="polite" style="margin-top:14px;"></div>
     </section>
 
     <input id="mergeLyricsFile1Picker" type="file" accept=".json,application/json" hidden>
